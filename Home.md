@@ -1,5 +1,11 @@
 Welcome to the RonBun wiki!
 
+0.. 準備。
+```
+git clone https://github.com/kygkygkyg/RonBun
+git remote add upstream https://github.com/kazuki-iwanaga/RonBun
+```
+
 1. `main(local)`を最新の`upstream/main`に更新する。
 ```
 git fetch upstream
@@ -19,11 +25,8 @@ git commit -m "Modified hogehoge"
 git checkout main
 git fetch upstream
 git merge upstream/main
-git merge yuga
-git push origin main
+git checkout yuga
+git merge main
+git push origin yuga
 ```
 4. GitHub上でプルリクエストを投げる。
-5. プルリクエストがマージされたら作業ブランチを畳む。
-```
-git branch -d yuga
-```
